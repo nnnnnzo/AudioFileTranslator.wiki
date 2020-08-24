@@ -1,3 +1,13 @@
-## Welcome to the AudioFileTranslator wiki!
+_"AFT.py" is a python module. It's made to be used inside another script without taking space._"AFT.py" is a python module. It's made to be used inside another script without taking space.</br> </br>
 
-**To Start using the framework go to the [.GetStarted](https://github.com/nnnzo/AudioFileTranslator/wiki/AudioFileTranslator.GetStarted) Page.**
+## How to Install AFT
+To use AFT, it's required to move "AFT.py" in the same directory of your own python script.
+
+## How to import it
+AFT can be imported by placing the following line of code at the start of your python script.</br>
+```python
+from AFT_Engine import *
+```
+
+## How to use it
+AFT can be used in a script by calling the [TranslationEngine()](#) function.
