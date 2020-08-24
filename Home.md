@@ -9,7 +9,7 @@ $ pip install SpeechRecognition
 ```
 
 ## How to Install AFT
-To use AFT, it's required to move "AFT.py" in the same directory of your own python script.
+To install AFT, you just have to move "AFT.py" in the same directory of your own python script.
 
 ## How to import it
 AFT can be imported by placing the following line of code at the start of your python script.</br>
