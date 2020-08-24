@@ -10,4 +10,4 @@ from AFT_Engine import *
 ```
 
 ## How to use it
-AFT can be used in a script by calling the [TranslationEngine()](#) function.
+AFT can be used in a script by calling the [TranslationEngine()](https://github.com/nnnzo/AudioFileTranslator/wiki/AudioFileTranslator.TranslationEngine()) function.
