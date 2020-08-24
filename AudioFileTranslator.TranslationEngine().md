@@ -7,7 +7,7 @@ The TranslationEngine() function need 4 arguments in the following order: </br>
 - "SourceLanguageCode"
 - "DestinationLanguageCode"
 
-</br>Exemple (a French audio that we want to translate into Japanese):
+</br>_Exemple (a French audio that we want to translate into Japanese):_
 ```python
 TranslationEngine("audio.wav", "fr-FR", "fr", "ja")
 ```
