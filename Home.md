@@ -1,6 +1,13 @@
 # Get Started
 _"AFT.py" is a python module. It's made to be used inside another script without taking space._"AFT.py" is a python module. It's made to be used inside another script without taking space.</br> </br>
 
+*AFT need this two python modules in order to work:
+</br>
+```shell 
+$ pip install googletrans
+$ pip install SpeechRecognition
+```
+
 ## How to Install AFT
 To use AFT, it's required to move "AFT.py" in the same directory of your own python script.
 
