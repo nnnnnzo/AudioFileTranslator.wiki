@@ -1,7 +1,7 @@
 # Get Started
 _"AFT.py" is a python module. It's made to be used inside another script without taking space._</br> </br>
 
-*AFT need this two python modules in order to work:
+**AFT need this two python modules in order to work:**
 </br>
 ```shell 
 $ pip install googletrans
